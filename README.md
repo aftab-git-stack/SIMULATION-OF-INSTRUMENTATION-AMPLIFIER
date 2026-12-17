@@ -59,15 +59,8 @@ Where:
 9. Observe and record the output voltage.
 10. Verify the simulated output with the theoretical output.
 
-## OBSERVATION TABLE
-
-| S.No | V1 (V) | V2 (V) | Output Voltage (V) |
-|---|---:|---:|---:|
-| 1 | 0.1 | 0.2 | |
-| 2 | 0.1 | 0.3 | |
-| 3 | 0.1 | 0.4 | |
-| 4 | 0.1 | 0.5 | |
 
 ## RESULT
 Thus, the instrumentation amplifier circuit was designed and simulated successfully. The output voltage was observed and verified with the theoretical gain equation
-<img width="1918" height="963" alt="image" src="https://github.com/user-attachments/assets/1cec4a55-5055-48c3-a3a1-8d3a293baf4e" />
+<img width="2050" height="1057" alt="Screenshot_20261208-223629_YouTube~2" src="https://github.com/user-attachments/assets/692ad7cd-c2d6-4111-ade2-e5556b2292c1" />
+
